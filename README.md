@@ -1,4 +1,6 @@
-## Hello there 👋
+## Digital Literacy & AI Course 
+- These are what I learned so far from Digital Literacy & AI Course
+
 - 1. Research, Academic Citation & Digital Ethics
 
 Learning how to conduct effective research using credible and reliable digital sources.
