@@ -48,3 +48,5 @@ Understanding AI agents and how they differ from traditional AI chatbots.
 Exploring how AI agents can perform multi-step tasks, interact with digital tools, and execute actions based on specific instructions.
 
 Learning how automation can simplify repetitive processes, improve workflow efficiency, and support decision-making.
+
+- My contact: Telegram user name: @Ketekunsovath
